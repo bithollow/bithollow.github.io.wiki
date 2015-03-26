@@ -5,3 +5,4 @@
 5. Industrial design
 6. fork QT ground station
 7. fork DronePlanner
+8. add RPI SD card auto script
