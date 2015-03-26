@@ -3,3 +3,5 @@
 3. Build a prototype of breakout board to verify our HW design concept
 4. Create formal website for project introduction
 5. Industrial design
+6. fork QT ground station
+7. fork DronePlanner
