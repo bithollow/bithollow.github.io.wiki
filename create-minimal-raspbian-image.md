@@ -78,6 +78,7 @@ Create new user
 
     # adduser bit
     # usermod -a -G bithollow,sudo bit
+    # passwd bit
 
 Exit chroot
 
