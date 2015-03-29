@@ -82,3 +82,7 @@ Create new user
 Exit chroot
 
     # exit
+
+Cleanup QEMU
+
+    # sudo rm rootfs/usr/bin/qemu-arm-static
