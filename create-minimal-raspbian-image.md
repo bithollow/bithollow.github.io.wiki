@@ -18,7 +18,8 @@ Build image using debootstrap, ind mirror here: <[Raspbian mirror](http://www.ra
 
 Add the raspbian mirror used to /etc/apt/sources.list
 
-    $ sudo sh -c 'echo deb <Raspbian mirror> wheezy main > rootfs/etc/apt/sources.list'
+    $ sudo sh -c 'echo deb <Raspbian mirror> wheezy main > \
+      rootfs/etc/apt/sources.list'
 
 Configure Raspbian
 Edit /etc/hostname
