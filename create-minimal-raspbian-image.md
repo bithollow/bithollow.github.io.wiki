@@ -1,0 +1,55 @@
+Debian/Ubuntu Host
+
+Install required package
+
+    $ sudo apt-get install qemu qemu-user qemu-user-static binfmt-support debootstrap
+
+Build image using debootstrap, ind mirror here: <[Raspbian mirror](http://www.raspbian.org/RaspbianMirrors)>
+
+    $ cd <working dir>
+    $ sudo debootstrap --foreign --no-check-gpg --include=ca-certificates --arch=armhf wheezy rootfs <Raspbian mirror>
+    $ sudo cp $(which qemu-arm-static) rootfs/usr/bin
+    $ sudo chroot rootfs/ /debootstrap/debootstrap --second-stage --verbose
+
+Add the raspbian mirror used to /etc/apt/sources.list
+
+    $ sudo sh -c 'echo deb <Raspbian mirror> wheezy main > rootfs/etc/apt/sources.list'
+
+Configure Raspbian
+Edit /etc/hostname
+
+    $ sudo sh -c 'echo rpi-linuxcnc >rootfs/etc/hostname'
+
+Edit /etc/hosts
+
+    $ sudo sh -c 'echo -e 127.0.0.1\\trpi-linuxcnc >> rootfs/etc/hosts'
+
+Edit network interface
+
+    $ sudo sh -c 'cat> rootfs/etc/network/interfaces << EOF
+      auto lo
+      iface lo inet loopback
+      auto eth0
+      iface eth0 inet dhcp
+      EOF
+      '
+Edit /etc/fstab
+
+    $ sudo sh -c 'cat> rootfs/etc/fstab << EOF
+      proc /proc proc defaults 0 0
+      /dev/mmcblk0p1 /boot vfat defaults 0 0
+      EOF
+      '
+Create /etc/resolv.conf
+
+    $ sudo cp /etc/resolv.conf rootfs/etc
+
+Chroot
+
+    $ sudo chroot rootfs /bin/bash
+
+Set locale to ignore warnings
+
+    $ LC_ALL=C
+    $ LANGUAGE=C
+    $ LANG=C
