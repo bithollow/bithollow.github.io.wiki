@@ -18,20 +18,22 @@ Build image using debootstrap, ind mirror here: <[Raspbian mirror](http://www.ra
 
 Add the raspbian mirror used to /etc/apt/sources.list
 
-    $ sudo sh -c 'echo deb <Raspbian mirror> wheezy main > rootfs/etc/apt/sources.list'
+    $ sudo bash -c 'echo deb <Raspbian mirror> wheezy main > rootfs/etc/apt/sources.list'
 
 Configure Raspbian
 Edit /etc/hostname
 
-    $ sudo sh -c 'echo bithollow >rootfs/etc/hostname'
+    $ sudo bash -c 'echo bithollow >rootfs/etc/hostname'
 
 Edit /etc/hosts
 
-    $ sudo sh -c 'echo -e 127.0.0.1\\tbithollow >> rootfs/etc/hosts'
+`
+$ sudo bash -c 'echo -e 127.0.0.1\\tbithollow >> rootfs/etc/hosts'
+`
 
 Edit network interface
 
-    $ sudo sh -c 'cat> rootfs/etc/network/interfaces << EOF
+    $ sudo bash -c 'cat> rootfs/etc/network/interfaces << EOF
       auto lo
       iface lo inet loopback
       auto eth0
@@ -40,7 +42,7 @@ Edit network interface
       '
 Edit /etc/fstab
 
-    $ sudo sh -c 'cat> rootfs/etc/fstab << EOF
+    $ sudo bash -c 'cat> rootfs/etc/fstab << EOF
       proc /proc proc defaults 0 0
       /dev/mmcblk0p1 /boot vfat defaults 0 0
       EOF
