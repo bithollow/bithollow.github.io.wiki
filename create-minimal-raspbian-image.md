@@ -80,4 +80,5 @@ Create new user
     # usermod -a -G bithollow,sudo bit
 
 Exit chroot
+
     # exit
