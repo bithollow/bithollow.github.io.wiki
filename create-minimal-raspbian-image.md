@@ -23,11 +23,11 @@ Add the raspbian mirror used to /etc/apt/sources.list
 Configure Raspbian
 Edit /etc/hostname
 
-    $ sudo sh -c 'echo rpi-linuxcnc >rootfs/etc/hostname'
+    $ sudo sh -c 'echo bithollow >rootfs/etc/hostname'
 
 Edit /etc/hosts
 
-    $ sudo sh -c 'echo -e 127.0.0.1\\trpi-linuxcnc >> rootfs/etc/hosts'
+    $ sudo sh -c 'echo -e 127.0.0.1\\tbithollow >> rootfs/etc/hosts'
 
 Edit network interface
 
