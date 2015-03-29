@@ -84,8 +84,7 @@ Install required packages
 
 ```shell
 # apt-get update
-# apt-get install --no-install-recommends locales sudo bc ssh \
-ntp gettext autoconf
+# apt-get install --no-install-recommends locales sudo bc ssh ntp gettext autoconf
 ```
 
 Cleanup Apt cache
