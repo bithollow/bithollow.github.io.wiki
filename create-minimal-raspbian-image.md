@@ -2,14 +2,19 @@ Debian/Ubuntu Host
 
 Install required package
 
-    $ sudo apt-get install qemu qemu-user qemu-user-static binfmt-support debootstrap
+    $ sudo apt-get install qemu qemu-user qemu-user-static \
+      binfmt-support debootstrap
 
 Build image using debootstrap, ind mirror here: <[Raspbian mirror](http://www.raspbian.org/RaspbianMirrors)>
 
     $ cd <working dir>
-    $ sudo debootstrap --foreign --no-check-gpg --include=ca-certificates --arch=armhf wheezy rootfs <Raspbian mirror>
+    $ sudo debootstrap --foreign \
+      --no-check-gpg \
+      --include=ca-certificates \
+      --arch=armhf wheezy rootfs <Raspbian mirror>
     $ sudo cp $(which qemu-arm-static) rootfs/usr/bin
-    $ sudo chroot rootfs/ /debootstrap/debootstrap --second-stage --verbose
+    $ sudo chroot rootfs/ /debootstrap/debootstrap \
+      --second-stage --verbose
 
 Add the raspbian mirror used to /etc/apt/sources.list
 
