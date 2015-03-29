@@ -56,6 +56,28 @@ Chroot
 
 Set locale to ignore warnings
 
-    $ LC_ALL=C
-    $ LANGUAGE=C
-    $ LANG=C
+    # LC_ALL=C
+    # LANGUAGE=C
+    # LANG=C
+
+Install required packages
+
+    # apt-get update
+    # apt-get install --no-install-recommends locales sudo bc ssh ntp gettext autoconf
+
+Cleanup Apt cache
+
+    # apt-get clean
+
+Create bithollow group
+
+    # addgroup bithollow
+    # addgroup root bithollow
+
+Create new user
+
+    # adduser bit
+    # usermod -a -G bithollow,sudo bit
+
+Exit chroot
+    # exit
