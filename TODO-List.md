@@ -8,9 +8,6 @@
 6. fork QT ground station
 7. fork DronePlanner
 
-# DOING
-
-
 # DONE
 1. add RPI SD card auto script
 
