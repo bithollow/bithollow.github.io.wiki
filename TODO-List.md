@@ -1,3 +1,5 @@
+# TODO
+
 1. Collect chips information
 2. Add our board config to Adrupoilt
 3. Build a prototype of breakout board to verify our HW design concept
@@ -5,4 +7,10 @@
 5. Industrial design
 6. fork QT ground station
 7. fork DronePlanner
-8. add RPI SD card auto script
+
+# DOING
+
+
+# DONE
+1. add RPI SD card auto script
+
