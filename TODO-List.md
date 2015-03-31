@@ -7,6 +7,8 @@
 5. Industrial design
 6. fork QT ground station
 7. fork DronePlanner
+8. armv7 kernel build how to
+9. armv7 rootfs how to
 
 # DONE
 1. add RPI SD card auto script
