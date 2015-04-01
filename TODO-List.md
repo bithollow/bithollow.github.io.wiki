@@ -9,6 +9,10 @@
 7. fork DronePlanner
 8. armv7 kernel build how to
 9. armv7 rootfs how to
+10. purchases electronic parts
+11. Block diagrom design
+12. PCB Layout
+13. Coding
 
 # DONE
 1. add RPI SD card auto script
