@@ -32,5 +32,5 @@ Config locale and timezone
 
 ```shell
 $ sudo dpkg-reconfigure locales
-$ dpkg-reconfigure tzdata
+$ sudo dpkg-reconfigure tzdata
 ```
