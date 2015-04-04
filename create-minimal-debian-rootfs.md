@@ -127,9 +127,11 @@ This rootfs will let your RPI2 take the advantages of armv7hf. For cross compili
 
 ```shell
 $ sudo cp -a rootfs cross-compile-rootfs
+$ sudo cp $(which qemu-arm-static) cross-compile-rootfs/usr/bin
 $ sudo chroot cross-compile-rootfs
 # su bit
 $ sudo apt-get install build-essential ncurses-dev bc file tree
 $ cd $BITHOLLOW/linux
 $ make ARCH=arm O=build XXX_defconfig
+$ ...
 ```
