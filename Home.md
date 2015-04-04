@@ -4,6 +4,7 @@ Welcome to the docs wiki!
 * [build linux preempt rt](https://github.com/bithollow/linux/wiki/build-linux-preempt-rt)
 * [create minimal raspbian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-raspbian-rootfs)
 * [create sd card](https://github.com/bithollow/docs/wiki/create-sd-card)
+* [build linux preempt rt for raspberry pi 2](https://github.com/bithollow/linux/wiki/build-linux-preempt-rt-for-raspberry-pi-2)
 * [TODO list](https://github.com/bithollow/docs/wiki/TODO-List)
 
 More things are coming soon...
