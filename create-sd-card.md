@@ -25,3 +25,12 @@ $ sudo sh -c 'bzcat rpi.img.bz2 > /dev/mmcblk0'
 ```
 
 Now plug this card into RPI and boot.
+
+Post install
+
+Config locale and timezone
+
+```shell
+$ sudo dpkg-reconfigure locales
+$ dpkg-reconfigure tzdata
+```
