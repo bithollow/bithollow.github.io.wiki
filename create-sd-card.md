@@ -7,7 +7,7 @@ This wiki page asumes you have a file structure like:
         |   `-- root
         `-- rootfs
 
-'rootfs' has been prepared as in <[create minial raspbian image](https://github.com/bithollow/docs/wiki/create-minimal-raspbian-image)>
+'rootfs' has been prepared as in <[create minimal raspbian image](https://github.com/bithollow/docs/wiki/create-minimal-raspbian-image)>
 
 ```shell
 $ cd $BITHOLLOW
