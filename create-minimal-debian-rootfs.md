@@ -7,7 +7,7 @@ $ sudo apt-get install qemu qemu-user qemu-user-static \
 binfmt-support debootstrap
 ```
 
-Build image using debootstrap, find mirror here: <[Debian mirror](https://www.debian.org/mirror/list-full)>, eg, http://ftp.cn.debian.org/debian
+Build image using debootstrap, find mirror here: <[Debian mirror](https://www.debian.org/mirror/list-full)>, for example, http://ftp.cn.debian.org/debian
 
 ```shell
 $ cd <working dir>
