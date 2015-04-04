@@ -3,14 +3,23 @@
 1. Collect chips information (droneboost)
 
     HAT for RPI B+ & RPI2
+
     SPEC: ACC/MAG/GYRO/BARO/GNSS/PWM
+
     ACC/GYRO = GY86 or MPU9250
+
     BARO = MS6511
+
     MAG = HMC5883L
+
     GNSS = u-blox m8n
+
     PWM = PCA9685
+
     RCInput  = PPM or PWM?
+
     RCOutput = PWM?
+
     Ardupilot already support MPU9250
 
 2. Add our board config to Adrupoilt (onceme)
