@@ -7,7 +7,7 @@ $ sudo apt-get install qemu qemu-user qemu-user-static \
 binfmt-support debootstrap
 ```
 
-Build image using debootstrap, ind mirror here: <[Raspbian mirror](http://www.raspbian.org/RaspbianMirrors)>
+Build image using debootstrap, find mirror here: <[Raspbian mirror](http://www.raspbian.org/RaspbianMirrors)>
 
 ```shell
 $ cd <working dir>
