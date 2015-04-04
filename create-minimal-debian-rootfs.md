@@ -55,7 +55,7 @@ Edit /etc/fstab
 ```shell
 $ sudo bash -c 'cat> rootfs/etc/fstab << EOF
 proc /proc proc defaults 0 0
-/dev/mmcblk0p1 /boot vfat defaults 0 0
+/dev/mmcblk0p1 /boot/firmware vfat defaults 0 0
 EOF
 '
 ```
