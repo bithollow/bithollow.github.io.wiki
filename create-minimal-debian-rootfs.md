@@ -126,18 +126,6 @@ To enable serial console, add this line to rootfs/etc/inittab
 
     T2:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100
 
-Probably you will see some error message about pcm512x while kernel booting
-
-    [    5.896470] pcm512x 1-004d: Failed to reset device: -5
-    [    5.906717] pcm512x: probe of 1-004d failed with error -5
-    [    5.914510] pcm512x 1-004c: Failed to reset device: -5
-    [    5.921840] pcm512x: probe of 1-004c failed with error -5
-
-Simply put pcm512x into blacklist in rootfs
-```shell
-$ sudo sh -c 'echo > blacklist snd_soc_pcm512x >> rootfs/etc/modprobe.d/raspi-blacklist.conf'
-```
-
 This rootfs will let your RPI2 take the advantages of armv7hf. For cross compiling of RPI2 software in your host machine, please create a full copy of the minimum rootfs directory, after that, we can chroot to the copy and install more packages without polluting the rootfs directory for creating sd card. For example,
 
 ```shell
