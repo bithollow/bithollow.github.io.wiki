@@ -20,12 +20,12 @@ $ sudo chroot rootfs/ /debootstrap/debootstrap \
 --second-stage --verbose
 ```
 
-Add the raspbian mirror used to /etc/apt/sources.list
+Add the debian mirror used to /etc/apt/sources.list
 
 ```shell
 $ sudo sh -c 'echo deb <Debian mirror> wheezy main > rootfs/etc/apt/sources.list'
 ```
-Configure Raspbian
+Configure Debian
 Edit /etc/hostname
 
 ```shell
@@ -51,6 +51,8 @@ iface wlan0 inet dhcp
 EOF
 '
 ```
+
+Refer to [connect to wifi ap](https://gist.github.com/onceme/e31b68bb55e36a53b496) to connect your ap
 
 Edit /etc/fstab
 
