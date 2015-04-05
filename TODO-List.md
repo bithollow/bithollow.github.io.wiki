@@ -35,8 +35,6 @@
 4. Create formal website for project introduction (pending)
 5. Industrial design (pending)
 6. Mobile DroidPlanner like GCS on iOS (pending)
-8. armv7 kernel build how to (onceme)
-9. armv7 rootfs how to (onceme)
 10. purchases electronic parts (all)
 11. Block diagrom design (pending)
 12. PCB Layout (pending)
@@ -46,3 +44,5 @@
 1. add RPI SD card auto script
 2. fork QT ground station
 3. fork DronePlanner
+4. armv7 kernel build how to
+5. armv7 rootfs how to
