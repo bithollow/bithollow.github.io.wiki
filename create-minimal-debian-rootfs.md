@@ -89,7 +89,7 @@ Install required packages
 
 ```shell
 # apt-get update
-# apt-get install --no-install-recommends locales sudo bc ssh ntp gettext autoconf wpasupplicant
+# apt-get install --no-install-recommends locales sudo bc ssh ntpdate gettext autoconf wpasupplicant
 ```
 
 Cleanup Apt cache
