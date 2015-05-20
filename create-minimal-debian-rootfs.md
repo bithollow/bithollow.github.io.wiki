@@ -29,7 +29,7 @@ Configure Debian
 Edit /etc/hostname
 
 ```shell
-$ sudo sh -c 'echo bithollow >rootfs/etc/hostname'
+$ sudo sh -c 'echo bithollow > rootfs/etc/hostname'
 ```
 
 Edit /etc/hosts
@@ -58,7 +58,7 @@ Edit /etc/fstab
 
 ```shell
 $ sudo mkdir -p rootfs/boot/firmware
-$ sudo bash -c 'cat> rootfs/etc/fstab << EOF
+$ sudo bash -c 'cat > rootfs/etc/fstab << EOF
 proc /proc proc defaults 0 0
 /dev/mmcblk0p1 /boot/firmware vfat defaults 0 0
 EOF
