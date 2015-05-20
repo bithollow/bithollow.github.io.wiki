@@ -2,14 +2,14 @@ Welcome to the docs wiki!
 
 * [first on bithollow](https://github.com/bithollow/docs/wiki/first-on-bithollow)
 
-* RPI1 + Raspbian
+### RPI1 + Raspbian ###
 --------------------------------------------------------------------------------------------------------------
 * [build linux preempt rt for raspberry pi 1](https://github.com/bithollow/linux/wiki/build-linux-preempt-rt)
 * [create minimal raspbian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-raspbian-rootfs)
 * [create sd card for raspbian](https://github.com/bithollow/docs/wiki/create-sd-card)
 
 
-* RPI2 + Debian
+### RPI2 + Debian ### 
 --------------------------------------------------------------------------------------------------------------
 * [build linux preempt rt for raspberry pi 2](https://github.com/bithollow/linux/wiki/build-linux-preempt-rt-for-raspberry-pi-2)
 * [create minimal debian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-debian-rootfs)
