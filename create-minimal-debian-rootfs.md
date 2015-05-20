@@ -14,7 +14,7 @@ $ cd <working dir>
 $ sudo debootstrap --foreign \
 --no-check-gpg \
 --include=ca-certificates \
---arch=armhf wheezy rootfs <Debian mirror>
+--arch=armhf jessie rootfs <Debian mirror>
 $ sudo cp $(which qemu-arm-static) rootfs/usr/bin
 $ sudo chroot rootfs/ /debootstrap/debootstrap \
 --second-stage --verbose
@@ -23,7 +23,7 @@ $ sudo chroot rootfs/ /debootstrap/debootstrap \
 Add the debian mirror used to /etc/apt/sources.list
 
 ```shell
-$ sudo sh -c 'echo deb <Debian mirror> wheezy main > rootfs/etc/apt/sources.list'
+$ sudo sh -c 'echo deb <Debian mirror> jessie main > rootfs/etc/apt/sources.list'
 ```
 Configure Debian
 Edit /etc/hostname
@@ -47,7 +47,7 @@ iface lo inet loopback
 auto eth0
 iface eth0 inet dhcp
 auto wlan0
-iface wlan0 inet dhcp
+iface wlan0 inet manual
 EOF
 '
 ```
