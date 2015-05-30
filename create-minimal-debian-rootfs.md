@@ -71,6 +71,12 @@ Create /etc/resolv.conf
 $ sudo cp /etc/resolv.conf rootfs/etc
 ```
 
+Set I2C High-Speed mode (400KHz)
+
+```shell
+$ sudo sh -c 'echo options i2c_bcm2708 baudrate=409600 > /etc/modprobe.d/i2c.conf'
+```
+
 Chroot
 
 ```shell
