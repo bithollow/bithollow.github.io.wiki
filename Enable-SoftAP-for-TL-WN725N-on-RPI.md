@@ -1,6 +1,7 @@
 To enable SoftAP on TP-Link TL-WN725N, we need "hostapd" + "DHCP server".
 
 For "DHCP server", there are several choices like isc-dhcp-server, udhcpd and etc.
+
 For "hostapd", a [special version of hostapd(wpa_supplicant_hostapd-0.8)](https://dn-gutspot.qbox.me/8188eu_USB_linux.zip) which uses driver "rtl871xdrv" is necessary. 
 
 Basically, following page will guild you to install & config DHCP server and hostapd.
