@@ -17,6 +17,6 @@ Welcome to the docs wiki!
 ### MISC. ###
 --------------------------------------------------------------------------------------------------------------
 * [TODO list](https://github.com/bithollow/docs/wiki/TODO-List)
-* [Enable SoftAP on RPI](https://github.com/bithollow/docs/wiki/Enable-SoftAP-on-RPI)
+* [Enable SoftAP on RPI](https://github.com/bithollow/docs/wiki/Enable-SoftAP-for-TL-WN725N-on-RPI)
 
 More things are coming soon...
