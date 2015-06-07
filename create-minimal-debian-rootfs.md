@@ -130,7 +130,7 @@ Cleanup QEMU
 $ sudo rm rootfs/usr/bin/qemu-arm-static
 ```
 
-To enable serial console, add this line to rootfs/etc/inittab
+To enable serial console, add this line to rootfs/etc/inittab (Debian Jessie don't need this)
 
     T2:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100
 
