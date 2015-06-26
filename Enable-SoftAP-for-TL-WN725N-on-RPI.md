@@ -13,13 +13,8 @@ $sudo apt-get install hostapd isc-dhcp-server
 
 (You may need to sudo apt-get update if the Pi can't seem to get to the apt-get repositories)
 
-![Step1](https://learn.adafruit.com/assets/9021)
+![ raspberry_pi_aptgethostapd.gif](dddddd)
 
-(text above shows udhcpd but that doesnt work as well as isc-dhcp-server, still, the output should look similar)
-
-
-(You may need to sudo apt-get update if the Pi can't seem to get to the apt-get repositories)
- raspberry_pi_aptgethostapd.gif
 (text above shows udhcpd but that doesnt work as well as isc-dhcp-server, still, the output should look similar)
 Set up DHCP server
 
