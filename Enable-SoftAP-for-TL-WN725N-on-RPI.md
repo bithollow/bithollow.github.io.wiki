@@ -22,14 +22,12 @@ Set up DHCP server
 Next we will edit /etc/dhcp/dhcpd.conf, a file that sets up our DHCP server - this allows wifi connections to automatically get IP addresses, DNS, etc.
 
 Run this command to edit the file`
- sudo nano /etc/dhcp/dhcpd.conf
+    sudo nano /etc/dhcp/dhcpd.conf
 Find the lines that say
-Copy Code
 
-option domain-name "example.org";
-option domain-name-servers ns1.example.org, ns2.example.org;
+    option domain-name "example.org";
+    option domain-name-servers ns1.example.org, ns2.example.org;
 and change them to add a # in the beginning so they say
-Copy Code
 
 #option domain-name "example.org";
 #option domain-name-servers ns1.example.org, ns2.example.org;
