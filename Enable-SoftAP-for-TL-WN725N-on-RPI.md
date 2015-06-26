@@ -44,14 +44,13 @@ and remove the # so it says
 
     # If this DHCP server is the official DHCP server for the local
     # network, the authoritative directive should be uncommented.
-authoritative;
+    authoritative;
 
 ![raspberry_pi_authoritatinve.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
 
 Then scroll down to the bottom and add the following lines
-Copy Code
 
-subnet 192.168.42.0 netmask 255.255.255.0 {
+    subnet 192.168.42.0 netmask 255.255.255.0 {
 	range 192.168.42.10 192.168.42.50;
 	option broadcast-address 192.168.42.255;
 	option routers 192.168.42.1;
@@ -59,8 +58,10 @@ subnet 192.168.42.0 netmask 255.255.255.0 {
 	max-lease-time 7200;
 	option domain-name "local";
 	option domain-name-servers 8.8.8.8, 8.8.4.4;
-}
- raspberry_pi_iscdhcpconf.gif
+    }
+
+![raspberry_pi_iscdhcpconf.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+
 Save the file by typing in Control-X then Y then return
 
 Run
