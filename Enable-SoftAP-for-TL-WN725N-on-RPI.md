@@ -20,7 +20,7 @@ Set up DHCP server
 
 Next we will edit /etc/dhcp/dhcpd.conf, a file that sets up our DHCP server - this allows wifi connections to automatically get IP addresses, DNS, etc.
 
-Run this command to edit the file`
+Run this command to edit the file
     sudo nano /etc/dhcp/dhcpd.conf
 Find the lines that say
 
