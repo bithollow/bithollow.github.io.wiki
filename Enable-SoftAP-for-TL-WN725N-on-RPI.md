@@ -9,18 +9,19 @@ For "hostapd", a [special version of hostapd(wpa_supplicant_hostapd-0.8)](https:
 Following is the detailed steps:
 
 $sudo apt-get update
+
 $sudo apt-get install hostapd isc-dhcp-server
 
 (You may need to sudo apt-get update if the Pi can't seem to get to the apt-get repositories)
 
-![ raspberry_pi_aptgethostapd.gif](dddddd)
+![ raspberry_pi_aptgethostapd.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
 
 (text above shows udhcpd but that doesnt work as well as isc-dhcp-server, still, the output should look similar)
 Set up DHCP server
 
 Next we will edit /etc/dhcp/dhcpd.conf, a file that sets up our DHCP server - this allows wifi connections to automatically get IP addresses, DNS, etc.
 
-Run this command to edit the file
+Run this command to edit the file`
  sudo nano /etc/dhcp/dhcpd.conf
 Find the lines that say
 Copy Code
