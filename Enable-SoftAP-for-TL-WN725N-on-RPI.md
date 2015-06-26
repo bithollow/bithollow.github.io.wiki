@@ -5,6 +5,9 @@ For "DHCP server", there are several choices like isc-dhcp-server, udhcpd and et
 For "hostapd", a [special version of hostapd(wpa_supplicant_hostapd-0.8)](https://github.com/bithollow/tools/blob/master/wpa_supplicant_hostapd-0.8_rtw_20120803.zip) uses driver "rtl871xdrv" is necessary. 
 
 ---------------------------------------------------------------------------------------------------------
+Install Software
+
+***
 
 Next up we install the software onto the RPi that will act as the 'hostap' (host access point) You need internet access for this step so make sure that Ethernet connection is up!
 
