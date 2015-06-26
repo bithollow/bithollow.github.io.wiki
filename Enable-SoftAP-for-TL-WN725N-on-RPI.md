@@ -13,7 +13,7 @@ Next up we install the software onto the RPi that will act as the 'hostap' (host
 
 (You may need to sudo apt-get update if the Pi can't seem to get to the apt-get repositories)
 
-![ raspberry_pi_aptgethostapd.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+![raspberry_pi_aptgethostapd.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
 
 (text above shows udhcpd but that doesnt work as well as isc-dhcp-server, still, the output should look similar)
 Set up DHCP server
@@ -21,28 +21,33 @@ Set up DHCP server
 Next we will edit /etc/dhcp/dhcpd.conf, a file that sets up our DHCP server - this allows wifi connections to automatically get IP addresses, DNS, etc.
 
 Run this command to edit the file
+
     sudo nano /etc/dhcp/dhcpd.conf
+
 Find the lines that say
 
     option domain-name "example.org";
     option domain-name-servers ns1.example.org, ns2.example.org;
+
 and change them to add a # in the beginning so they say
 
-#option domain-name "example.org";
-#option domain-name-servers ns1.example.org, ns2.example.org;
+    #option domain-name "example.org";
+    #option domain-name-servers ns1.example.org, ns2.example.org;
+
 Find the lines that say
-Copy Code
 
-# If this DHCP server is the official DHCP server for the local
-# network, the authoritative directive should be uncommented.
-#authoritative;
+    # If this DHCP server is the official DHCP server for the local
+    # network, the authoritative directive should be uncommented.
+    #authoritative;
+
 and remove the # so it says
-Copy Code
 
-# If this DHCP server is the official DHCP server for the local
-# network, the authoritative directive should be uncommented.
+    # If this DHCP server is the official DHCP server for the local
+    # network, the authoritative directive should be uncommented.
 authoritative;
- raspberry_pi_authoritatinve.gif
+
+![raspberry_pi_authoritatinve.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+
 Then scroll down to the bottom and add the following lines
 Copy Code
 
