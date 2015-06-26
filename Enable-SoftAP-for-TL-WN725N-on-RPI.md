@@ -6,11 +6,10 @@ For "hostapd", a [special version of hostapd(wpa_supplicant_hostapd-0.8)](https:
 
 ---------------------------------------------------------------------------------------------------------
 
-Following is the detailed steps:
+Next up we install the software onto the RPi that will act as the 'hostap' (host access point) You need internet access for this step so make sure that Ethernet connection is up!
 
-$sudo apt-get update
-
-$sudo apt-get install hostapd isc-dhcp-server
+    $sudo apt-get update
+    $sudo apt-get install hostapd isc-dhcp-server
 
 (You may need to sudo apt-get update if the Pi can't seem to get to the apt-get repositories)
 
