@@ -6,7 +6,7 @@ For "hostapd", a [special version of hostapd(wpa_supplicant_hostapd-0.8)](https:
 
 Following are detailed steps:
 
-*Install Software*
+# Install Software
 
 ***
 
