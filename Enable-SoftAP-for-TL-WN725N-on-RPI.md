@@ -51,13 +51,13 @@ and remove the # so it says
 Then scroll down to the bottom and add the following lines
 
     subnet 192.168.42.0 netmask 255.255.255.0 {
-	range 192.168.42.10 192.168.42.50;
-	option broadcast-address 192.168.42.255;
-	option routers 192.168.42.1;
-	default-lease-time 600;
-	max-lease-time 7200;
-	option domain-name "local";
-	option domain-name-servers 8.8.8.8, 8.8.4.4;
+	    range 192.168.42.10 192.168.42.50;
+	    option broadcast-address 192.168.42.255;
+	    option routers 192.168.42.1;
+	    default-lease-time 600;
+	    max-lease-time 7200;
+	    option domain-name "local";
+	    option domain-name-servers 8.8.8.8, 8.8.4.4;
     }
 
 ![raspberry_pi_iscdhcpconf.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
@@ -65,10 +65,15 @@ Then scroll down to the bottom and add the following lines
 Save the file by typing in Control-X then Y then return
 
 Run
- sudo nano /etc/default/isc-dhcp-server
+
+    sudo nano /etc/default/isc-dhcp-server
+
 and scroll down to INTERFACES="" and update it to say INTERFACES="wlan0" 
- raspberry_pi_dhcpwlan0.gif
+
+![raspberry_pi_dhcpwlan0.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+
 close and save the file
+
 Set up wlan0 for static IP
 
 If you happen to have wlan0 active because you set it up, run sudo ifdown wlan0
