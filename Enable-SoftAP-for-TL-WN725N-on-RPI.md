@@ -12,8 +12,6 @@ Following are detailed steps:
 
 ## Install Software
 
-***
-
 Next up we install the software onto the RPi that will act as the 'hostap' (host access point) You need internet access for this step so make sure that Ethernet connection is up!
 
     $sudo apt-get update
@@ -82,7 +80,7 @@ and scroll down to INTERFACES="" and update it to say INTERFACES="wlan0"
 
 close and save the file
 
-Set up wlan0 for static IP
+## Set up wlan0 for static IP
 
 If you happen to have wlan0 active because you set it up, run sudo ifdown wlan0
 There's no harm in running it if you're not sure
