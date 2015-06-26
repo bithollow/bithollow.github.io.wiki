@@ -4,8 +4,9 @@ For "DHCP server", there are several choices like isc-dhcp-server, udhcpd and et
 
 For "hostapd", a [special version of hostapd(wpa_supplicant_hostapd-0.8)](https://github.com/bithollow/tools/blob/master/wpa_supplicant_hostapd-0.8_rtw_20120803.zip) uses driver "rtl871xdrv" is necessary. 
 
----------------------------------------------------------------------------------------------------------
-Install Software
+Following are detailed steps:
+
+*Install Software*
 
 ***
 
