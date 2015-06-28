@@ -283,12 +283,6 @@ https://learn.adafruit.com/setting-up-a-raspberry-pi-as-a-wifi-access-point/inst
 And, following page explained why the special hostapd(wpa_supplicant_hostapd-0.8) is needed. 
 https://gutspot.com/2013/01/30/%E7%94%A8raspberry-pi%E5%88%B6%E4%BD%9C%E6%97%A0%E7%BA%BF%E8%B7%AF%E7%94%B1%E8%BF%87%E7%A8%8B%E7%9A%84%E6%9C%AD%E8%AE%B02-%E7%BC%96%E8%AF%918188eu%E8%8A%AF%E7%89%87%E7%9A%84%E6%97%A0%E7%BA%BF%E7%BD%91/
 
-
-
-
-
-Appendix: 
-
 http://www.rpiblog.com/2012/12/turn-raspberry-pi-into-wireless-access.html
 
 http://www.daveconroy.com/turn-your-raspberry-pi-into-a-wifi-hotspot-with-edimax-nano-usb-ew-7811un-rtl8188cus-chipset/
