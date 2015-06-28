@@ -82,10 +82,14 @@ close and save the file
 
 ## Set up wlan0 for static IP
 
-If you happen to have wlan0 active because you set it up, run sudo ifdown wlan0
+If you happen to have wlan0 active because you set it up, run 
+
+    sudo ifdown wlan0
+
 There's no harm in running it if you're not sure
  ![raspberry_pi_ifdownwlan0.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_ifdownwlan0.gif)
-Next we will set up the wlan0 connection to be static and incoming. run sudo nano /etc/network/interfaces to edit the file
+Next we will set up the wlan0 connection to be static and incoming. run 
+    sudo nano /etc/network/interfaces to edit the file
 
 Find the line auto wlan0 and add a # in front of the line, and in front of every line afterwards. If you don't have that line, just make sure it looks like the screenshot below in the end! Basically just remove any old wlan0 configuration settings, we'll be changing them up
 
