@@ -52,7 +52,7 @@ and remove the # so it says
     # network, the authoritative directive should be uncommented.
     authoritative;
 
-![raspberry_pi_authoritatinve.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+![raspberry_pi_authoritatinve.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_authoritatinve.gif)
 
 Then scroll down to the bottom and add the following lines
 
