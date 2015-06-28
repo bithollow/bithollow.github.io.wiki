@@ -66,7 +66,7 @@ Then scroll down to the bottom and add the following lines
 	    option domain-name-servers 8.8.8.8, 8.8.4.4;
     }
 
-![raspberry_pi_iscdhcpconf.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+![raspberry_pi_iscdhcpconf.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_iscdhcpconf.gif)
 
 Save the file by typing in Control-X then Y then return
 
@@ -76,7 +76,7 @@ Run
 
 and scroll down to INTERFACES="" and update it to say INTERFACES="wlan0" 
 
-![raspberry_pi_dhcpwlan0.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+![raspberry_pi_dhcpwlan0.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_dhcpwlan0.gif)
 
 close and save the file
 
@@ -84,7 +84,7 @@ close and save the file
 
 If you happen to have wlan0 active because you set it up, run sudo ifdown wlan0
 There's no harm in running it if you're not sure
- raspberry_pi_ifdownwlan0.gif
+ ![raspberry_pi_ifdownwlan0.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_ifdownwlan0.gif)
 Next we will set up the wlan0 connection to be static and incoming. run sudo nano /etc/network/interfaces to edit the file
 
 Find the line auto wlan0 and add a # in front of the line, and in front of every line afterwards. If you don't have that line, just make sure it looks like the screenshot below in the end! Basically just remove any old wlan0 configuration settings, we'll be changing them up
@@ -98,12 +98,12 @@ iface wlan0 inet static
   address 192.168.42.1
   netmask 255.255.255.0
 After allow-hotplug wlan0 - see below for an example of what it should look like.  Any other lines afterwards should have a # in front to disable them
- raspberry_pi_staticip.gif
+ ![raspberry_pi_staticip.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_staticip.gif)
 Save the file (Control-X Y <return>) 
 
 Assign a static IP address to the wifi adapter by running 
 sudo ifconfig wlan0 192.168.42.1
- raspberry_pi_ifconfigwlan0.gif
+ ![raspberry_pi_ifconfigwlan0.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_ifconfigwlan0.gif)
 Configure Access Point
 
 Now we can configure the access point details. We will set up a password-protected network so only people with the password can connect.
@@ -127,7 +127,7 @@ wpa_key_mgmt=WPA-PSK
 wpa_pairwise=TKIP
 rsn_pairwise=CCMP
 If you are not using the Adafruit wifi adapters, you may have to change the driver=rtl871xdrv to say driver=nl80211 or something, we don't have tutorial support for that tho, YMMV!
- raspberry_pi_edithostapdconf.gif
+ ![raspberry_pi_edithostapdconf.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_edithostapdconf.gif)
 Save as usual. Make sure each line has no extra spaces or tabs at the end or beginning - this file is pretty picky!
 
 Now we will tell the Pi where to find this configuration file. Run sudo nano /etc/default/hostapd
@@ -136,7 +136,7 @@ Find the line #DAEMON_CONF="" and edit it so it says DAEMON_CONF="/etc/hostapd/h
 Don't forget to remove the # in front to activate it!
 
 Then save the file
- raspberry_pi_hostapdconf.gif
+ ![raspberry_pi_hostapdconf.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_hostapdconf.gif)
 Configure Network Address Translation
 
 Setting up NAT will allow multiple clients to connect to the WiFi and have all the data 'tunneled' through the single Ethernet IP. (But you should do it even if only one client is going to connect)
@@ -151,7 +151,7 @@ Also run
  sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
 to activate it immediately
 
- raspberry_pi_sysctrl.gif
+ ![raspberry_pi_sysctrl.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_sysctrl.gif)
 Run the following commands to create the network translation between the ethernet port eth0 and the wifi port wlan0
 Copy Code
 
@@ -164,7 +164,7 @@ sudo iptables -S
 To make this happen on reboot (so you don't have to type it every time) run
 
  sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"
- raspberry_pi_iptables.gif
+ ![raspberry_pi_iptables.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_iptables.gif)
 run sudo nano /etc/network/interfaces and add 
  up iptables-restore < /etc/iptables.ipv4.nat
 to the very end
@@ -185,14 +185,14 @@ sudo mv hostapd /usr/sbin
 set it up so its valid to run with
 sudo chmod 755 /usr/sbin/hostapd
  
- raspberry_pi_swaphostapd.gif
+ ![raspberry_pi_swaphostapd.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_swaphostapd.gif)
 First test!
 
 Finally we can test the access point host! Run
  sudo /usr/sbin/hostapd /etc/hostapd/hostapd.conf
 To manually run hostapd with our configuration file. You should see it set up and use wlan0 then you can check with another wifi computer that you see your SSID show up. If so, you have successfully set up the access point.
- raspberry_pi_testap.gif
- raspberry_pi_pi_ap.gif
+ ![raspberry_pi_testap.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_testap.gif)
+ ![raspberry_pi_pi_ap.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_pi_ap.gif)
 You can try connecting and disconnecting from the Pi_AP with the password you set before (probably Raspberry if you copied our hostapd config), debug text will display on the Pi console but you won't be able to connect through to the Ethernet connection yet. 
 Cancel the test by typing Control-C in the Pi console to get back to the Pi command line
 Finishing up!
@@ -208,7 +208,7 @@ To start the daemon services. Verify that they both start successfully (no 'fail
 Then to make it so it runs every time on boot
  sudo update-rc.d hostapd enable 
 sudo update-rc.d isc-dhcp-server enable
- raspberry_pi_updaterc.gif
+ ![raspberry_pi_updaterc.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_updaterc.gif)
 Extra: Removing WPA-Supplicant
 Depending on your distro, you may need to remove WPASupplicant. Do so by running this command:
 Copy Code
