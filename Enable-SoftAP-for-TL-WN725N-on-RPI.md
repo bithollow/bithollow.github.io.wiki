@@ -19,10 +19,7 @@ Next up we install the software onto the RPi that will act as the 'hostap' (host
 
 (You may need to sudo apt-get update if the Pi can't seem to get to the apt-get repositories)
 
-
-![adaaaaa](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_aptgethostapd.gif)
-
-![raspberry_pi_aptgethostapd.gif](xxxxxxxxxxxxxxxxxxxxxxxxxxxxx)
+![raspberry_pi_aptgethostapd.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_aptgethostapd.gif)
 
 (text above shows udhcpd but that doesnt work as well as isc-dhcp-server, still, the output should look similar)
 Set up DHCP server
