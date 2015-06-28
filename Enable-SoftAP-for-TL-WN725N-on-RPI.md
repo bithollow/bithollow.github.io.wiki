@@ -151,7 +151,8 @@ Don't forget to remove the # in front to activate it!
 
 Then save the file
  ![raspberry_pi_hostapdconf.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_hostapdconf.gif)
-Configure Network Address Translation
+
+## Configure Network Address Translation
 
 Setting up NAT will allow multiple clients to connect to the WiFi and have all the data 'tunneled' through the single Ethernet IP. (But you should do it even if only one client is going to connect)
 
@@ -195,8 +196,7 @@ run
 
 to the very end
 
-
- raspberry_pi_etcnetworkinterface.gif
+![raspberry_pi_etcnetworkinterface.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_etcnetworkinterface.gif)
 
 ## Update hostapd
 
@@ -232,9 +232,11 @@ Finally we can test the access point host! Run
 To manually run hostapd with our configuration file. You should see it set up and use wlan0 then you can check with another wifi computer that you see your SSID show up. If so, you have successfully set up the access point.
  ![raspberry_pi_testap.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_testap.gif)
  ![raspberry_pi_pi_ap.gif](https://github.com/bithollow/bithollow.github.io/blob/master/img/raspberry_pi_pi_ap.gif)
+
 You can try connecting and disconnecting from the Pi_AP with the password you set before (probably Raspberry if you copied our hostapd config), debug text will display on the Pi console but you won't be able to connect through to the Ethernet connection yet. 
 Cancel the test by typing Control-C in the Pi console to get back to the Pi command line
-Finishing up!
+
+## Finishing up!
 
 OK now that we know it works, time to set it up as a 'daemon' - a program that will start when the Pi boots.
 Run the following commands
