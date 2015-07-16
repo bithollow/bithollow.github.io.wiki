@@ -1,1 +1,1 @@
-Avahi on RPI2
+Add Avahi for easy connectivity
