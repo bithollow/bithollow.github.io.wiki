@@ -26,6 +26,8 @@ Add fcgi setting in config file
         )
     )
 
+FastCGI example code in C can be referred from [here](https://github.com/toshic/libfcgi/blob/master/examples/log-dump.c).
+
 Edit lighttpd.config
 
     sudo nano /etc/lighttpd/lighttpd.conf
