@@ -34,3 +34,8 @@ Set html doc root and cgi-bin path in lighttpd.conf
 
     server.document-root        = "/home/bit/mywork/git/lighttpd_fcgi/html"
 
+Start lighttpd in back ground
+
+    sudo service lighttpd start
+
+
