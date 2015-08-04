@@ -20,3 +20,7 @@ Add http config in http.service file
     <port>80</port>
     </service>
     </service-group>
+
+Start Avahi-daemon
+
+    sudo service avahi-daemon start
