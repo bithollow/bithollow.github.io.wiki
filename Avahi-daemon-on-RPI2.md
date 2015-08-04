@@ -4,3 +4,19 @@ The Avahi mDNS/DNS-SD daemon implements Apple's Zeroconf architecture (also know
 ## Install Avahi-daemon on RPI
     
     sudo apt-get install avahi-daemon
+
+To add a http service config file
+
+    sudo nano /etc/avahi/services/http.service
+
+Add http config in http.service file
+
+    <?xml version="1.0" standalone='no'?>
+    <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+    <service-group>
+    <name replace-wildcards="yes">%h</name>
+    <service>
+    <type>_http._tcp</type>
+    <port>80</port>
+    </service>
+    </service-group>
