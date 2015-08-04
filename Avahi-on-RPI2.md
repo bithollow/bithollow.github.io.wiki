@@ -3,11 +3,11 @@
     sudo apt-get install lighttpd
     sudo apt-get install libfcgi-dev
 
-edit fcgi setting in by
+edit fcgi config file
 
     sudo nano /etc/lighttpd/conf-available/10-fastcgi.conf
 
-Add fcgi config
+Add fcgi setting in config file
 
     # /usr/share/doc/lighttpd/fastcgi.txt.gz
     # http://redmine.lighttpd.net/projects/lighttpd/wiki/Docs:ConfigurationOptions#mod_fastcgi-fastcgi
@@ -25,3 +25,12 @@ Add fcgi config
         )
         )
     )
+
+Edit lighttpd.config
+
+    sudo nano /etc/lighttpd/lighttpd.conf
+
+Set html doc root and cgi-bin path in lighttpd.conf
+
+    server.document-root        = "/home/bit/mywork/git/lighttpd_fcgi/html"
+
