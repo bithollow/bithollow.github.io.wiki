@@ -28,3 +28,5 @@ Start Avahi-daemon
 ssh to RPI by hostname
 
     ssh bithollow.local
+
+Access to RPI via browser on Window, you have to install Apple's Bonjour, there is no standalone edition of Bonjour, however you can install Bonjour Print Services instead. Please download it from [here](https://support.apple.com/kb/DL999?viewlocale=en_US&locale=en_US).
