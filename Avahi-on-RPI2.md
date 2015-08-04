@@ -1,4 +1,27 @@
 ## Install lighttpd and fastcgi on RPI
 
     sudo apt-get install lighttpd
-    sudo apt-get install libdev-fcgi
+    sudo apt-get install libfcgi-dev
+
+edit fcgi setting in by
+
+    sudo nano /etc/lighttpd/conf-available/10-fastcgi.conf
+
+Add fcgi config
+
+    # /usr/share/doc/lighttpd/fastcgi.txt.gz
+    # http://redmine.lighttpd.net/projects/lighttpd/wiki/Docs:ConfigurationOptions#mod_fastcgi-fastcgi
+
+    server.modules += ( "mod_fastcgi" )
+
+    fastcgi.debug = 1
+    fastcgi.server = (
+        ".fcgi" => (
+        "request.fcgi" => (
+            "socket" => "/tmp/request-fcgi.socket",
+            "check-local" => "disable",
+            "bin-path" => "/home/bit/mywork/git/lighttpd_fcgi/cgi/request.fcgi",
+            "max-procs" => 1
+        )
+        )
+    )
