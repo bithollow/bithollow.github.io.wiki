@@ -24,3 +24,7 @@ Add http config in http.service file
 Start Avahi-daemon
 
     sudo service avahi-daemon start
+
+ssh to RPI by hostname
+
+    ssh bithollow.local
