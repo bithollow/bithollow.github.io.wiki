@@ -38,4 +38,4 @@ Start lighttpd in back ground
 
     sudo service lighttpd start
 
-
+![lighttpd_fcgi.png](https://github.com/bithollow/bithollow.github.io/blob/master/img/lighttpd_fcgi.png)
