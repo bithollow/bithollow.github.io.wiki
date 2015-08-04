@@ -1,1 +1,0 @@
-Add Avahi for easy connectivity
