@@ -29,4 +29,7 @@ ssh to RPI by hostname
 
     ssh bithollow.local
 
+![bithollow_ssh.png](https://github.com/bithollow/bithollow.github.io/blob/master/img/bithollow_ssh.png)
+
 Access to RPI via browser on Window, you have to install Apple's Bonjour, there is no standalone edition of Bonjour, however you can install Bonjour Print Services instead. Please download it from [here](https://support.apple.com/kb/DL999?viewlocale=en_US&locale=en_US).
+![bithollow_browser.png](https://github.com/bithollow/bithollow.github.io/blob/master/img/bithollow_browser.png)
