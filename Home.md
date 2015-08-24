@@ -14,6 +14,10 @@ Welcome to the docs wiki!
 * [create minimal debian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-debian-rootfs)
 * [create sd card for debian](https://github.com/bithollow/docs/wiki/create-sd-card-for-debian)
 
+### Setup BH ###
+--------------------------------------------------------------------------------------------------------------
+* [Reference](https://github.com/bithollow/docs/wiki/BH-Setup-Reference)
+
 ### MISC. ###
 --------------------------------------------------------------------------------------------------------------
 * [TODO list](https://github.com/bithollow/docs/wiki/TODO-List)
