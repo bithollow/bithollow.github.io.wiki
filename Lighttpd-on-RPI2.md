@@ -38,7 +38,7 @@ Edit lighttpd.config
 
     sudo nano /etc/lighttpd/lighttpd.conf
 
-Set html doc root and cgi-bin path in lighttpd.conf
+Set html doc root path in lighttpd.conf
 
     server.document-root        = "/home/bit/mywork/git/lighttpd_fcgi/html"
 
