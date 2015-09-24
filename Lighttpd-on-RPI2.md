@@ -28,6 +28,12 @@ Add fcgi setting in config file
 
 FastCGI example code in C can be referred from [here](https://github.com/toshic/libfcgi/blob/master/examples/log-dump.c).
 
+Enable FastCGI
+
+    sudo lighttpd-enable-mod fastcgi
+
+This creates the symlinks /etc/lighttpd/conf-enabled/10-fastcgi.conf which points to /etc/lighttpd/conf-available/10-fastcgi.conf
+
 Edit lighttpd.config
 
     sudo nano /etc/lighttpd/lighttpd.conf
