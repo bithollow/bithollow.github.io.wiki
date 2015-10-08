@@ -112,6 +112,12 @@ Create new user
 # usermod -a -G bithollow,sudo bit
 ```
 
+Set I2C High-Speed mode (400KHz)
+
+```shell
+$ sudo sh -c 'echo options i2c_bcm2708 baudrate=409600 > /etc/modprobe.d/i2c.conf'
+```
+
 Exit chroot
 
 ```shell
@@ -122,12 +128,6 @@ Cleanup QEMU
 
 ```shell
 $ sudo rm rootfs/usr/bin/qemu-arm-static
-```
-
-Set I2C High-Speed mode (400KHz)
-
-```shell
-$ sudo sh -c 'echo options i2c_bcm2708 baudrate=409600 > /etc/modprobe.d/i2c.conf'
 ```
 
 To enable serial console, add this line to rootfs/etc/inittab (Debian Jessie doesn't need this)
