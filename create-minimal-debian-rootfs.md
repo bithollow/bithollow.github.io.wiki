@@ -52,7 +52,7 @@ EOF
 '
 ```
 
-Refer to [connect to wifi ap](https://gist.github.com/onceme/e31b68bb55e36a53b496) to connect your ap
+Refer to [connect-to-wifi-ap](https://gist.github.com/onceme/e31b68bb55e36a53b496) to connect your ap
 
 Edit /etc/fstab
 
