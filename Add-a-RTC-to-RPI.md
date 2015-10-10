@@ -21,7 +21,7 @@ Now, execute the following(need to su root):
   
 Now you can check the time which will be read from the DS1307 module:
 
-    hwclock -r -f /dev/rtc1
+    hwclock -r -f /dev/rtc0
 
 ![rtc3.png](https://github.com/bithollow/bithollow.github.io/blob/master/img/rtc3.png)
 
@@ -42,12 +42,12 @@ To validate the date and time were set correctly, execute:
 Now that the system time is set correctly, you can execute the following to write the system time to
 the DS1307:
 
-    hwclock -w -f /dev/rtc1
+    hwclock -w -f /dev/rtc0
 
 You can verify it was set correctly by executing the following command to read the date and time
 from the DS1307 RTC:
 
-    hwclock -r -f /dev/rtc1
+    hwclock -r -f /dev/rtc0
 
 Next, let's create service that will run each time you boot up your BBB. To start, create a directory
 and script that will be executed:
@@ -60,7 +60,7 @@ Now, with the nano text editor open, copy the following into the clock_init.sh s
     #!/bin/bash
     sleep 5
     echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
-    hwclock -s -f /dev/rtc1
+    hwclock -s -f /dev/rtc0
     hwclock -w
 
 Next, we'll create a service that will get started on boot, and execute the script we just created:
