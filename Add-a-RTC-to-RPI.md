@@ -91,3 +91,6 @@ You can always manually start and stop the service as well:
 That's it! Reboot your system and check that it all works:
 
     shutdown -r now
+
+More details please refer to 
+https://learn.adafruit.com/downloads/pdf/adding-a-real-time-clock-to-beaglebone-black.pdf
