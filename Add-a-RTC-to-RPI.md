@@ -77,3 +77,17 @@ Copy the following contents into that file, and save it:
     SyslogIdentifier=rtc_ds1307
     [Install]
     WantedBy=multi-user.target
+
+After saving the file, we'll need to actually enable the service so it starts each time as the system
+boots:
+
+    systemctl enable rtc-ds1307.service
+
+You can always manually start and stop the service as well:
+
+    systemctl start rtc-ds1307.service
+    systemctl stop rtc-ds1307.service
+
+That's it! Reboot your system and check that it all works:
+
+    shutdown -r now
