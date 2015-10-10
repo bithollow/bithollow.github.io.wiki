@@ -68,6 +68,7 @@ Next, we'll create a service that will get started on boot, and execute the scri
     nano /lib/systemd/system/rtc-ds1307.service
 
 Copy the following contents into that file, and save it:
+
     [Unit]
     Description=DS1307 RTC Service
     [Service]
