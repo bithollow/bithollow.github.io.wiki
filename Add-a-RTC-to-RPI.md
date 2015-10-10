@@ -39,3 +39,41 @@ To validate the date and time were set correctly, execute:
     #or more comprehensively (the RTC value will be inaccurate, we haven't set it yet):
     timedatectl
 
+Now that the system time is set correctly, you can execute the following to write the system time to
+the DS1307:
+
+    hwclock -w -f /dev/rtc1
+
+You can verify it was set correctly by executing the following command to read the date and time
+from the DS1307 RTC:
+
+    hwclock -r -f /dev/rtc1
+
+Next, let's create service that will run each time you boot up your BBB. To start, create a directory
+and script that will be executed:
+
+    mkdir /usr/share/rtc_ds1307
+    nano /usr/share/rtc_ds1307/clock_init.sh
+
+Now, with the nano text editor open, copy the following into the clock_init.sh script:
+
+    #!/bin/bash
+    sleep 5
+    echo ds1307 0x68 > /sys/class/i2c-adapter/i2c-1/new_device
+    hwclock -s -f /dev/rtc1
+    hwclock -w
+
+Next, we'll create a service that will get started on boot, and execute the script we just created:
+
+    nano /lib/systemd/system/rtc-ds1307.service
+
+Copy the following contents into that file, and save it:
+    [Unit]
+    Description=DS1307 RTC Service
+    [Service]
+    Type=simple
+    WorkingDirectory=/usr/share/rtc_ds1307
+    ExecStart=/bin/bash clock_init.sh
+    SyslogIdentifier=rtc_ds1307
+    [Install]
+    WantedBy=multi-user.target
