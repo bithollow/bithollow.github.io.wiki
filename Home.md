@@ -20,7 +20,6 @@ Welcome to the docs wiki!
 
 ### MISC. ###
 --------------------------------------------------------------------------------------------------------------
-* [TODO list](https://github.com/bithollow/docs/wiki/TODO-List)
 * [Enable SoftAP for TP-Link WN725N on RPI](https://github.com/bithollow/docs/wiki/Enable-SoftAP-for-TL-WN725N-on-RPI)
 * [Avahi-daemon on RPI2](https://github.com/bithollow/bithollow.github.io/wiki/Avahi-daemon-on-RPI2)
 * [Lighttpd & fcgi on RPI2](https://github.com/bithollow/bithollow.github.io/wiki/Lighttpd-on-RPI2)
