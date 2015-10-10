@@ -5,22 +5,6 @@ The Avahi mDNS/DNS-SD daemon implements Apple's Zeroconf architecture (also know
     
     sudo apt-get install avahi-daemon
 
-Add a http service config file
-
-    sudo nano /etc/avahi/services/http.service
-
-Add http config in http.service file
-
-    <?xml version="1.0" standalone='no'?>
-    <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
-    <service-group>
-    <name replace-wildcards="yes">%h</name>
-    <service>
-    <type>_http._tcp</type>
-    <port>80</port>
-    </service>
-    </service-group>
-
 Add a ssh service config file
 
     sudo nano /etc/avahi/services/ssh.service
@@ -34,6 +18,22 @@ Add ssh config in ssh.service file
     <service>
     <type>_ssh._tcp</type>
     <port>22</port>
+    </service>
+    </service-group>
+
+Add a http service config file
+
+    sudo nano /etc/avahi/services/http.service
+
+Add http config in http.service file
+
+    <?xml version="1.0" standalone='no'?>
+    <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+    <service-group>
+    <name replace-wildcards="yes">%h</name>
+    <service>
+    <type>_http._tcp</type>
+    <port>80</port>
     </service>
     </service-group>
 
