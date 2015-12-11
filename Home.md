@@ -22,6 +22,7 @@ Welcome to the docs wiki!
 --------------------------------------------------------------------------------------------------------------
 * [Brick1: Obstacle Detection and Avoidance](https://github.com/bithollow/bithollow.github.io/wiki/Obstacle-Detection-and-Avoidance)
 * [Brick2: Wireless power charge]()
+* [Brick3: ???]()
 
 ### MISC. ###
 --------------------------------------------------------------------------------------------------------------
