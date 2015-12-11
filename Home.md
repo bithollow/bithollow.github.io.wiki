@@ -18,6 +18,11 @@ Welcome to the docs wiki!
 --------------------------------------------------------------------------------------------------------------
 * [Reference](https://github.com/bithollow/docs/wiki/BH-Setup-Reference)
 
+### Bricks ###
+--------------------------------------------------------------------------------------------------------------
+* [Brick1: Obstacle Detection and Avoidance](https://github.com/bithollow/bithollow.github.io/wiki/Obstacle-Detection-and-Avoidance)
+* [Brick2: Wireless power charge]()
+
 ### MISC. ###
 --------------------------------------------------------------------------------------------------------------
 * [Enable SoftAP for TP-Link WN725N on RPI](https://github.com/bithollow/docs/wiki/Enable-SoftAP-for-TL-WN725N-on-RPI)
