@@ -35,9 +35,9 @@
 
   - 软件部分
     
-    为上述女儿板提供完全定制的RaspberryPI Real time Linux kernel、rootfs；提供Ardupilot控制软件的硬件抽象层支持（上述女儿板所带传感器外加模拟超声波输入）；提供Ardupilot地面站（APM Planner 2）软件支持。
+    为上述女儿板提供完全定制的RaspberryPI Real time Linux kernel、rootfs；提供Ardupilot控制软件的硬件抽象层支持（上述女儿板所带传感器外加模拟超声波输入）；提供Ardupilot地面站（APM Planner 2）软件支持；提供演示应用程序、传感器操作实例代码、文档手册。
 
-  - 下一步计划
+  - 下一步加入
 
     支持硬件光流传感器、机器视觉图像采集模组、二自由度云台控制和对应软件、TD-LTE数据连接等。
 
