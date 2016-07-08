@@ -1,11 +1,11 @@
-# 为IoT、Robotics开发者准备的通用传感器开发套件
+# Universal sensing cap kit for IoT, Robotics development
 
-- 背景
+- Background
 
-  IoT和Robotics的生态、动机、壁垒、市场、投资趋势介绍，从著名的BUSINESS INSIDER的统计说明
+  Introduction of IoT, Robotics ecosystem, drives, barrier, market, investment. Reported from BUSINESS INSIDER
   ![IoT](http://static-bii.businessinsider.com/image/5697ecbf771aeabc5e549175/infographic-%20the%20iot%202015_20150114.png%3C/p)
 
-  产业链条正在逐渐建立，研发机构、公司、团体都在积极投身于：原材料、制造、基础设备研发、应用开发等。在基础设备研发和应用开发中，为了获取来自环境的反馈，各种类型的传感器扮演了越来越重要的角色。对于一个处在早期开发的产品来讲，如何选择原型开发板和相关的传感器板，决定着成本、开发周期和人力投入的巨大差距。
+  Industry chain is gradually established, R&D institutions, companies, organizations are actively engaged in: raw materials, manufacturing, infrastructure, application development etc. 在基础设备研发和应用开发中，为了获取来自环境的反馈，各种类型的传感器扮演了越来越重要的角色。对于一个处在早期开发的产品来讲，如何选择原型开发板和相关的传感器板，决定着成本、开发周期和人力投入的巨大差距。
 
   基于各个电子厂家SoC的公用开发板，比如PandaBoard、BeagleBoard、Raspberry Pi、Arduino等等对于一线软硬研发人员来说是耳熟能详，在过去的几年里，无数成功的电子产品都是在类似公用开发板上先进行原型开发和验证。公用开发板逐渐形成了规模化的市场，拿Raspberry Pi系列来说，其[官方](https://www.raspberrypi.org/blog/five-million-sold/)公布，过去的3年里，截至2015年第一季度，已经售出各种型号的Raspberry Pi超过500万套。它的消费者主要有学生、各种学术研究人员、公司预研部门、业余爱好者等，这些人一起，建立了世界范围内的技术交流社区，通过各种社交通道，交流开发心得，展示开发成果...丰富的功能、可靠的硬件、成熟的技术资料、低廉的价格都是它难以抗拒的吸引力。
 
