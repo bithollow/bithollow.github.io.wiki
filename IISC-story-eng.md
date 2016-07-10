@@ -30,12 +30,12 @@
 
     BH module is designed to complement the public development board, adding movement attitude, environment data collecting, PWM I/O etc. With Raspberry Pi, Ardupilot together, to be the solution for unmanned aircraft controller; With any type of development board, one can make prototype for IoT devices, Robotics; In educational field, as a teaching sample, allow students to collect environment data via programming; It is also a good option for electronic model amateur and RC toy design houses.
 
-- 方案定义
-  - 硬件部分
+- Specification
+  - hardware
     
-    一块PCB经SMT贴片，集成加速度计、角速度计、磁场强度计、气压计、全球导航卫星系统（GNSS）、脉冲宽度调制（PWM）输入输出、实时时钟（RTC）、64KB外存（ROM）、模拟信号输入的女儿板，提供硬件扩展接口SPI、I2C、UART，兼容Raspberry Pi HAT标准，可通过GPIO控制单色、复合色LED若干。
+    A PCB (Printed Circuit Board) with SMT (Surface Mount Technology), integrated accelerometer, gyroscope, magnetometer, barometer, GNSS (Global Navigation Satellite System), PWM (Pulse Width Modulation) I/O, RTC (Real Rime Clock), 64KB ROM, analog in, hardware extension ports SPI, I2C, UART, compatible with Raspberry Pi HAT standard, single or composite color LEDs controlled over GPIO.
 
-  - 软件部分
+  - software
     
     为上述女儿板提供完全定制的RaspberryPI Real time Linux kernel、rootfs；提供Ardupilot控制软件的硬件抽象层支持（上述女儿板所带传感器外加模拟超声波输入）；提供Ardupilot地面站（APM Planner 2）软件支持；提供演示应用程序、传感器操作示例代码、文档手册。
 
