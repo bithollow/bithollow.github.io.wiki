@@ -31,26 +31,26 @@
     BH module is designed to complement the public development board, adding movement attitude, environment data collecting, PWM I/O etc. With Raspberry Pi, Ardupilot together, to be the solution for unmanned aircraft controller; With any type of development board, one can make prototype for IoT devices, Robotics; In educational field, as a teaching sample, allow students to collect environment data via programming; It is also a good option for electronic model amateur and RC toy design houses.
 
 - Specification
-  - hardware
+  - Hardware
     
     A PCB (Printed Circuit Board) with SMT (Surface Mount Technology), integrated accelerometer, gyroscope, magnetometer, barometer, GNSS (Global Navigation Satellite System), PWM (Pulse Width Modulation) I/O, RTC (Real Rime Clock), 64KB ROM, analog in, hardware extension ports SPI, I2C, UART, compatible with Raspberry Pi HAT standard, single or composite color LEDs controlled over GPIO.
 
-  - software
+  - Software
     
-    为上述女儿板提供完全定制的RaspberryPI Real time Linux kernel、rootfs；提供Ardupilot控制软件的硬件抽象层支持（上述女儿板所带传感器外加模拟超声波输入）；提供Ardupilot地面站（APM Planner 2）软件支持；提供演示应用程序、传感器操作示例代码、文档手册。
+    Provide fully customized Raspberry Pi Realtime Linux Kernel, Rootfs for the previous daughter board; Provide Ardupilot control software HAL (Hardware Abstract Layer) implementation (Also provide analog sonar HAL implementation out of the daughter board); Provide Ardupilot GCS (Ground Control Station) APMPlanner2 software support; Provide demo application, sample code to operate on sensors, documentation.
 
-  - 下一步加入
+  - Coming next
 
-    支持硬件光流传感器、机器视觉图像采集模组、二自由度云台控制和对应软件、TD-LTE数据连接等。
+    Implement Ardupilot HAL for optical flow sensor, computer vision image data collecting module, 2 DoF (Degree of Freedom) gimbal controller software, TD-LTE data link, etc..
 
-- 应用场景
-  - 原型开发
+- Application Scenario
+  - Prototype development
 
-    各种IoT、Robotics原型开发过程中对原生开发板的补足套件，从索尼内部逐渐推向外部。
+    Complement kit for native public development board used in IoT, Robotics prototyping process, push from Sony internal gradually toward to the outside.
 
-  - 教育
+  - Education
 
-    作为计算机科学、自动控制、程序设计教学工具。让学生动手实践，设计场景、组装硬件、设计控制程序。
+    As educational assistant tool for computer science, automation, programming design. Allow students hands-on practice, design scenario, assemble hardware, design control program etc..
 
   - 业余爱好、玩具
 
