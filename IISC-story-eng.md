@@ -121,18 +121,18 @@
 
     In this direction, design charger-base which meet the high power wireless changing standard (A4WP etc.), make it could be easily attached to existing infrastructures, such as changing pile build for electric cars, cellular phone base station etc.; Design software support for autonomous searching, changing, leaving the charger-base then back to original work. So as to resolve electric autonomous machines cannot function in long distance or refill its energy without human intervention. Provide wireless charging hardware and software solutions to related industries.
 
-  - BVR (Beyond Visual Rang) control
+  - BVR (Beyond Visual Range) control
 
     In this direction, get rid of the dependencies of private-band radio transmitting and receiving devices, acquire autonomous machine status, execute control command over cellular phone base station. Control link, data link could dynamically switch among multiple base station cellular, so as to achieve the purpose of remote controlling. For instance, UAVs can abandon the traditional hand-held radio remote control or receiver, only through the network connected GCS, reach  any area that the base station signal covers.
 
-- 短期目标、中期目标
-  - 短期目标
+- Objectives
+  - Short-term objectives
 
     依托于Raspberry Pi社区，作为教育平台，进入索尼探梦展示区（用半成品解释姿态控制背后的工作原理，如果可能的话）
     
     提出这个短期目标，主要是基于”激发和满足好奇心”这个公司使命，小孩子始终是最具有好奇心的人群，通过我们的方案和原型，有信心让小孩子感知并理解事物背后的原理，激发他们对于工程学的兴趣。同时，如果能够有幸给公司带来一些年轻的追捧者，将会非常乐意去尝试。
 
-  - 中期目标
+  - Mid-term objectives
 
     推广到公司内部有需要的开发部门，支持各种产品原型验证及开发（如果可能的话）
 
