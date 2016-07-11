@@ -50,20 +50,20 @@
 
   - Education
 
-    As educational assistant tool for computer science, automation, programming design. Allow students hands-on practice, design scenario, assemble hardware, design control program etc..
+    As educational assistant tool for computer science, automation, programming design. Allow students hands-on practice, design scenarios, assemble hardware, design control programs etc..
 
-  - 业余爱好、玩具
+  - Hobby, toy
 
-    DIY固定翼无人机、3～8旋翼无人机、无人车辆、无人船只，可从地面站规划自巡航路线、卫星定位、状态查询；为玩具设计厂提供方案。
+    DIY fix-wing plane, 3~8 multi-copter, rover, boat; It can set way-points for the cruise path, satellite positioning, pilot status inquires from GCS; Provide optional solution for toy design houses.
 
-  - 自动化控制
+  - Automatic control
 
-    作为野外无人作业机器人组件，可用于排爆、森林防火、建筑物外墙检测、高压线检查。
+    As components of field work robots, it can be used for EOD (Explosive Ordnance Disposal), forest fire, building facades inspection, power lines inspection.
 
-- 客户群体
-  - 开发者、工程师
-  - 学生
-  - DIY爱好者、玩具设计厂
+- Customer groups
+  - Developers, engineers
+  - Students
+  - DIY amateurs, toy design houses.
 
 - 设计何种原型，验证方案
 
