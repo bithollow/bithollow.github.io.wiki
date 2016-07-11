@@ -80,29 +80,27 @@
 
     In this phase, we will select proper open source software stack according to the quick evaluation prototype hardware, enable the software stack on this prototype hardware. In our idea, after the comprehensive evaluation, we plan to choose Linux 4.x kernel, Preempt RT 4.x patch, Debian Jessie armv7a hf rootfs, Ardupilot 3.x as the prototype software stack.
 
-  - PCB原理图和Layout设计
+  - Schematic and PCB layout
 
-    该阶段，我们会根据前期硬件快速验证原型的结果，来具体设计这块符合Raspberry Pi的HAT兼容标准的扩展板。
+    In this phase, according to the validation result on the quick evaluation prototype in previous phase, we will design a cap compatible with Raspberry Pi HAT standard.
 
-  - 小批量试制和软件优化
+  - Engineering sample production and software optimization
 
-    该阶段，我们会小批量试制这块扩展板，结合Raspberry Pi对选定的原型软件系统进行联合调试，并根据调试的结果，对相关硬件和软件进行优化修改，以期达到扩展板在功能上的整体稳定和可用状态。
+    In this phase, we will produce small batch of engineering samples for trial, together with the selected prototype software stack for Raspberry Pi to do integrated verification, based on the verification result, optimize related hardware and software, so as to achieve the overall stability and functionalities.
 
-  - 演示应用开发和展示
+  - Demo application development and demonstration
 
-    该阶段，我们会选定一个具体可行的应用场景，将我们的创想应用到该场景，并根据需要扩展开发使用场景所需要的软件系统。在我们的实际创想中，我们将会选取无人机飞控系统作为应用场景，因为飞控系统涉及到多种传感器的数据融合，非常适合全面验证我们的创想。
+    In this phase, we will select a concrete and feasible use case scenario, apply our idea to it, if necessary, develop software module required by the scenario in advance. In our actual idea, we will choose UAV flight controlling system as use case scenario, due to such system requires data fusion from various sensors, it is quite suitable to validate our idea.
 
-  - 软件反馈开源社区
+  - Contribute software developed to open source community
 
-    该阶段，我们会将前期积累的软件改进回馈给开源社区，以期和开源社区保持良好的互动，便于将我们的工作成果推广到Raspberry Pi的生态系统中去。
+    In this phase, we will contribute our software improvement in previous phases back to open source community, so as to maintain a good interaction with open source community, for the purpose to spread our work output to Raspberry Pi ecosystem in the future.
 
-- 目前技术核心
-  - 与ardupilot开源社区合作
-    - 集成传感数据融合
-
-    - 实现Linux HAL
-
-    - 实现Linux示例驱动和应用代码，为封装SDK做基础
+- Current core technology
+  - Cooperate with Ardupilot open source community
+    - Integrate sensor data fusion
+    - Implement Linux HAL
+    - Implement Linux sample driver and application as the base of encapsulating SDK
 
   - 改善AP上Linux相对MCU上RTOS的实时性，扩展并充分利用计算资源
 
