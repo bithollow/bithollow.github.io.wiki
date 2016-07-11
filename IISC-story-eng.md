@@ -102,28 +102,28 @@
     - Implement Linux HAL
     - Implement Linux sample driver and application as the base of encapsulating SDK
 
-  - 改善AP上Linux相对MCU上RTOS的实时性，扩展并充分利用计算资源
+  - Improve the real time response on AP + Linux compare to MCU + RTOS, extend and fully utilize computing resources
 
-    为了满足传感器数据采集的实时性需要，我们采用实时Linux内核，考虑到制作演示系统的时间限制，我们使用Real time kernel patch这种最容易实现并且实时性比较好的方式。今后，考虑到硬实时性的需要，还会进一步整合Xenomai等比较完善的实时框架。
+    In order to fulfill the real time sensor data acquisition needs, we plan to adopt real time Linux kernel. Considering the limited time to create demonstration system, we choose preempt rt kernel patch, it is easy to apply, also has good real time response. In future, considering the needs of hard real time, we will introduce better real time framework like Xenomai in advance.
 
-- 将来技术延展价值和内容
+- Technology extension value and content in future
 
-  在当前我们通用传感器开发套件方案的基础上，还可以进一步挖掘Raspberry Pi的AP运算潜力，并通过扩展外置传感器种类，实现下面几个方向的技术延伸：
-  - 集成视觉导航
+  On top of our universal sensor cap development kit, we can squeeze the AP computing power inside Raspberry Pi, through adding the types of external sensors, implement following extended technologies in several directions:
+  - Integrate visioning navigation
 
-    该方向上，可以集成索尼高品质的图像传感器，并融合光流传感器，超声波距离传感器的传感数据，开发基于视觉景深的壁障算法，实现视觉自主导航。
+    In this direction, we can integrate high quality Sony image sensor, together with optical flow sensor, sonar, develop vision-based obstacle avoidance algorithm, implement visual autonomous navigation.
 
-  - 集成av streaming
+  - Integrate A/V streaming
 
-    该方向上，可以集成LTE网络数传功能，结合索尼监控安防相机中常用的ONVIF等协议，实现视频流的实时转播和在线存储等功能。
+    In this direction, we can utilize LTE data link, implement ONVIF like protocol interfaces usually seeing in Sony's surveillance cameras, achieve to broadcast real time A/V streams or online storing etc..
 
-  - 无线充电
+  - Wireless charging
 
-    该方向上，设计符合无线大功率充电标准（A4WP等）的充电基座，使其可以依附于已有基础设施，如电动车企业建立的充电桩、通讯网络基站等；设计自治式找寻、自充、自动驶离充电站继续作业的软件支撑。旨在解决电驱动自治机器不能长距离无人作业、补充能量，向相关行业提供无线充电软硬件解决方案。<添加充电基座依附于基础设施为自治机器充电示意图>
+    In this direction, design charger-base which meet the high power wireless changing standard (A4WP etc.), make it could be easily attached to existing infrastructures, such as changing pile build for electric cars, cellular phone base station etc.; Design software support for autonomous searching, changing, leaving the charger-base then back to original work. So as to resolve electric autonomous machines cannot function in long distance or refill its energy without human intervention. Provide wireless charging hardware and software solutions to related industries.
 
-  - 超视距控制
+  - BVR (Beyond Visual Rang) control
 
-    该方向上，摆脱使用私有频段无线电发射接收装置，通过通讯网络基站获得自治机器状态、实施控制。控制链、数据链可以在多基站小区内动态切换，而达到远距离控制目的。例如，无人飞机可以不再使用手持传统无线电遥控器、接收机，仅仅通过连入互联网络的地面站控制，到达任何基站信号覆盖的地区。<添加基站和自治机器互联示意图>
+    In this direction, get rid of the dependencies of private-band radio transmitting and receiving devices, acquire autonomous machine status, execute control command over cellular phone base station. Control link, data link could dynamically switch among multiple base station cellular, so as to achieve the purpose of remote controlling. For instance, UAVs can abandon the traditional hand-held radio remote control or receiver, only through the network connected GCS, reach  any area that the base station signal covers.
 
 - 短期目标、中期目标
   - 短期目标
