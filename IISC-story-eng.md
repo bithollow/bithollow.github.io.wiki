@@ -65,20 +65,20 @@
   - Students
   - DIY amateurs, toy design houses.
 
-- 设计何种原型，验证方案
+- Prototyping, validating solution
 
-  近两年，基于IoT概念的智能健康运动产品和消费类无人机产品市场的爆发，带有定位，姿态获取功能的传感器元件价格逐年下降，多传感器的数据融合技术也逐渐开始普及，因此我们选取并集成了市面上容易采购到，且开源社区支持比较好的一些传感器元件，并结合目前社区非常活跃的Raspberry Pi作为我们通用传感器开发套件的原型论证方案。<此处添加示意图>
+  In recent years, due to the outbreak of IoT concept based smart health sport products and individual consumer level UAV in the market, the price of the parts with positioning and attitude acquisition functions are gradually declining. Multi-sensors data fusion technology began to spread. Thus, we plan to select and integrate sensor parts available in the market which easily to be purchased, also these have good open source community support, in advance, combining with Raspberry Pi which has very active community, as our universal sensor cap development kit prototype solution.
 
-- 开发流程
+- Development process
 
-  为了推出我们的通用传感器开发套件v1.0版本，我们需要经历下面几个工作阶段：
-  - 面包板硬件原型搭建
+  To produce our universal sensor cap development kit v1.0, the need to go through the following phases:
+  - Hardware prototype on breadboard
 
-    该阶段，为了快速验证创想的可行性，我们会用面包板和市面上能采购到的传感器模组来搭建硬件快速验证原型，为后续PCB设计提供参考。
+    In this phase, in order to quickly verify the feasibility of our idea, we are going to use a breadboard and existing sensor module in the market to build a quick evaluation prototype, as the reference of later PCB design.
 
-  - 原型软件系统选取和整合
+  - Prototype software stack and integrating
 
-    该阶段，我们会根据搭建好的硬件快速验证原型选取合适的开源软件系统，使整合好的软件能够在硬件快速验证原型上正常运行起来。在我们的创想中，经综合评估，我们预计会选择Linux 4.x内核，Preempt RT 4.x实时内核Patch，Debian Jessie armv7a hf根文件系统，ArduPilot 3.x软件等为原型软件系统。
+    In this phase, we will select proper open source software stack according to the quick evaluation prototype hardware, enable the software stack on this prototype hardware. In our idea, after the comprehensive evaluation, we plan to choose Linux 4.x kernel, Preempt RT 4.x patch, Debian Jessie armv7a hf rootfs, Ardupilot 3.x as the prototype software stack.
 
   - PCB原理图和Layout设计
 
