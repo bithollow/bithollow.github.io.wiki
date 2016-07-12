@@ -128,35 +128,30 @@
 - Objectives
   - Short-term objectives
 
-    依托于Raspberry Pi社区，作为教育平台，进入索尼探梦展示区（用半成品解释姿态控制背后的工作原理，如果可能的话）
+    Relying on Raspberry Pi community, as an educational platform, join into "Sony ExploraScience" (use semi-finished module to explain mechanism behind attitude controlling).
     
-    提出这个短期目标，主要是基于”激发和满足好奇心”这个公司使命，小孩子始终是最具有好奇心的人群，通过我们的方案和原型，有信心让小孩子感知并理解事物背后的原理，激发他们对于工程学的兴趣。同时，如果能够有幸给公司带来一些年轻的追捧者，将会非常乐意去尝试。
+    We raised this short-term objective mainly because of the company mission "inspires and fulfills your curiosity". Children are always the most curious people, through our programs and prototypes, we have the confidence to make children perceive and understand the principles behind things, motivate their interest in engineering. In the meantime, if we could have the opportunity to bring some young fans to the company, we are more than willing to do so.
 
   - Mid-term objectives
 
-    推广到公司内部有需要的开发部门，支持各种产品原型验证及开发（如果可能的话）
+    Promoting to the company's internal development departments, sustaining prototyping and validating of various products (if possible).
 
-    提出这个中期目标，主要为了体现”洞悉何为我们的顾客所珍视，并以充沛的激情和清晰的目标为他们提供所需”这个价值观，我们面对的客户都是来自公司内部，基于实际从事的工作中所碰到的问题，发现内部客户有这样的需求，对于整个大公司来说，目前的认知非常有限，
-但如果能够通过这个创想切实解决一些内部客户的需求，将乐于去挑战。
+    We raised this mid-term objective mainly because of the company values "discovering what our customers value, and delivering it to them with passion and a clear sense of purpose", we face customers inside the company, based on the problems we met in our duty work, we found some internal customers have such kind of needs. For the "One Sony", our understanding is still limited, but if we can satisfy some of these needs, we are happy to challenge.
 
-- 投入估算
-  - 做一个Raspberry Pi的HAT板
-    -  2人月
+- Resources estimation
+  - Raspberry Pi HAT
+    -  2 man / months
     -  3000RMB
-      - PCB制板 x 3套
-      - SMT贴片 x 3套
-      - 元器件 x 3套
-  - 做一个介绍性的网站
-    -  1人月
+      - PCB productiong * 3 pcs
+      - SMT * 3 suites
+      - Parts * 3 suites
+  - Build an introductory website
+    -  1 man / month
     -  1000RMB
-      - 域名服务费 x 3年
-  - 做模型控制的演示（一架无人模型飞机、一辆无人模型小车、一艘无人模型船只）
-    -  2人月
+      - Domain service * 3 years
+  - Build demonstration prototypes (a quadcopter, a rover or a boat)
+    -  2 man / months
     -  6000RMB
-      - Raspberry Pi3 x 3套
-      - 模型飞机机架及动力总成 x 1套
-      - 模型小车机架及动力总成 x 1套 
-
-### ETA
-- 6/M完成细节内容和部分插图，6/E完成完整演示用PPT
-- 直接在本页编辑加入内容细节，实在太多的部分做成公开gist，从这里链接过去
+      - Raspberry Pi3 * 3 sets
+      - quadcopter frame and power train * 1 set
+      - a rover frame and power train * 1 set
