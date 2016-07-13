@@ -43,7 +43,7 @@
 
     Implement Ardupilot HAL for optical flow sensor, computer vision image data collecting module, 2 DoF (Degree of Freedom) gimbal controller software, LTE (Long-Term Evolution) data link, etc..
 
-- Application Scenario
+- Application scenario
   - Prototype development
 
     Complement kit for native public development board used in IoT, Robotics prototyping process, push from Sony internal gradually toward to the outside.
