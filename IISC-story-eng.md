@@ -142,7 +142,7 @@
   - Raspberry Pi HAT
     -  2 man / months
     -  3000RMB
-      - PCB productiong * 3 pcs
+      - PCB producing * 3 pcs
       - SMT * 3 suites
       - Parts * 3 suites
   - Build an introductory website
