@@ -14,6 +14,10 @@ Welcome to the docs wiki!
 * [create minimal debian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-debian-rootfs)
 * [create sd card for debian](https://github.com/bithollow/docs/wiki/create-sd-card-for-debian)
 
+### RPI3 + Debian(jessie) ###
+--------------------------------------------------------------------------------------------------------------
+* [create minimal debian rootfs](https://github.com/bithollow/bithollow.github.io/wiki/create-minimal-debian-rootfs-for-raspberry-pi-3)
+
 ### Setup BH ###
 --------------------------------------------------------------------------------------------------------------
 * [Reference](https://github.com/bithollow/docs/wiki/BH-Setup-Reference)
