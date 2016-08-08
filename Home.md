@@ -16,7 +16,7 @@ Welcome to the docs wiki!
 
 ### RPI3 + Debian(jessie) ###
 --------------------------------------------------------------------------------------------------------------
-* [create minimal debian rootfs](https://github.com/bithollow/bithollow.github.io/wiki/create-minimal-debian-rootfs-for-raspberry-pi-3)
+* [create minimal debian rootfs](https://github.com/bithollow/bithollow.github.io/wiki/create-minimal-debian-rootfs-for-RPI3)
 
 ### Setup BH ###
 --------------------------------------------------------------------------------------------------------------
