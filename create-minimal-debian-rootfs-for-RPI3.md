@@ -52,8 +52,6 @@ EOF
 '
 ```
 
-Refer to [connect-to-wifi-ap](https://gist.github.com/onceme/e31b68bb55e36a53b496) to connect your ap
-
 Edit /etc/fstab
 
 ```shell
@@ -129,10 +127,6 @@ Cleanup QEMU
 ```shell
 $ sudo rm rootfs/usr/bin/qemu-arm-static
 ```
-
-To enable serial console, add this line to rootfs/etc/inittab (Debian Jessie doesn't need this)
-
-    T2:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100
 
 This rootfs will let your RPI3 take the advantages of armv7hf. For cross compiling of RPI3 software in your host machine, please create a full copy of the minimum rootfs directory, after that, we can chroot to the copy and install more packages without polluting the rootfs directory for creating sd card. For example,
 
