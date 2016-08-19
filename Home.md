@@ -4,7 +4,7 @@ Welcome to the docs wiki!
 
 ### RPI1 + Raspbian ###
 --------------------------------------------------------------------------------------------------------------
-* [build linux preempt rt for raspberry pi 1](https://github.com/bithollow/linux/wiki/build-linux-preempt-rt)
+* [build linux preempt rt for raspberry pi 1](https://github.com/bithollow/linux/wiki/build-linux-preempt-rt-for-raspberry-pi-1)
 * [create minimal raspbian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-raspbian-rootfs)
 * [create sd card for raspbian](https://github.com/bithollow/docs/wiki/create-sd-card)
 
