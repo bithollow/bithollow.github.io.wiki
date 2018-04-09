@@ -34,19 +34,27 @@ $ sudo sh -c 'echo bithollow > rootfs/etc/hostname'
 Edit /etc/hosts
 
 ```shell
-$ sudo sh -c 'echo -e 127.0.0.1\\tbithollow >> rootfs/etc/hosts'
+$ sudo sh -c 'echo 127.0.0.1\\tbithollow >> rootfs/etc/hosts'
 ```
 
 Edit network interface
 
 ```shell
 $ sudo sh -c 'cat > rootfs/etc/network/interfaces << EOF
+# interfaces(5) file used by ifup(8) and ifdown(8)
+# Include files from /etc/network/interfaces.d:
+source-directory /etc/network/interfaces.d
+
+# The loopback network interface
 auto lo
 iface lo inet loopback
-auto eth0
-iface eth0 inet dhcp
-auto wlan0
-iface wlan0 inet manual
+
+# The primary network interfaces
+allow-hotplug enp0s3
+iface enp0s3 inet manual
+
+auto wlp3s0 
+iface wlp3s0 inet manual
 EOF
 '
 ```
@@ -55,7 +63,7 @@ Edit /etc/fstab
 
 ```shell
 $ sudo mkdir -p rootfs/boot/firmware
-$ sudo bash -c 'cat > rootfs/etc/fstab << EOF
+$ sudo sh -c 'cat > rootfs/etc/fstab << EOF
 proc /proc proc defaults 0 0
 /dev/mmcblk0p1 /boot/firmware vfat defaults 0 0
 EOF
